@@ -13,6 +13,10 @@
 
 `station-grid-locator: FN03ng`
 
+**ignored-callsigns** specifies a set of callsigns to ignore. This is intended to prevent self-spotting. Callsigns should be separated by spaces.
+
+`ignored-callsigns: W2AXR KD2CDL` 
+
 ## Logging Settings
 
 **log-level** sets the logging verbosity. A higher number indicates more verbosity. The recommended value is 3. When debugging, 8 is suggested. Note that the larger the value, the more log messages will be generated, resulting in more CPU time being used and large log files.
