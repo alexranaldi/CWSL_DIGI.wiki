@@ -2,7 +2,7 @@ Welcome to the CWSL_DIGI wiki!
 
 # Receivers
 CWSL_DIGI v0.89 works with:
-* CWSL and any receiver that works with SkimServ and CWSL (8 slices)
+* Any receiver that works with SkimServ and CWSL (8 slices)
 * QS1R via Qs1rIntf.dll
 * Stemlab Red Pitaya 122.88-16
 * * OpenHPSDR protocol 1 interface (8 slices x 2 receivers = 16 slices)
