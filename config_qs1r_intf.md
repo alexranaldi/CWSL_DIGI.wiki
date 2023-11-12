@@ -27,6 +27,5 @@ receivers:
           - {frequency: 14080000, mode: FT4 }
         # 40m
           - {frequency: 7074000, mode: FT8 }
-          - {frequency: 14080000, mode: FT4 }
 
 ```
