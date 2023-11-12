@@ -11,7 +11,7 @@ CWSL_DIGI v0.89 has been tested with:
 
 CWSL_DIGI may work with other receivers that use the OpenHPSDR protocol 1, or that have Interface DLL's for SkimServ. CWSL_DIGI is capable of loading and using SkimServ interface DLLs.
 
-CWSL_DIGI v0.89 supports multiple receivers. For example, it is possible to use a QS1R and Red Pitaya together for 24 slices in one instance of CWSL_DIGI.
+CWSL_DIGI v0.89 supports multiple receivers. For example, it is possible to use a QS1R and Red Pitaya together for 8+8+7=23 slices in one instance of CWSL_DIGI.
 
 CWSL_DIGI v0.88 and earlier require CWSL and will work with any receiver that works with SkimServ and CWSL.
 
