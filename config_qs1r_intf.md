@@ -7,9 +7,8 @@ The set of frequency slices must be specified in the receiver settings. Each dec
 
 Example:
 
-```
 
-    
+```
 receivers:
 
     - receiver-id: 1
