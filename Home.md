@@ -1,5 +1,18 @@
 Welcome to the CWSL_DIGI wiki!
 
+# Receivers
+CWSL_DIGI v0.89 works with:
+* CWSL and any receiver that works with SkimServ and CWSL (8 slices)
+* QS1R via Qs1rIntf.dll
+* Stemlab Red Pitaya 122.88-16
+* * OpenHPSDR protocol 1 interface (8 slices x 2 receivers = 16 slices)
+* * HermesIntf.dll (8 slices x 2 receivers = 16 slices)
+* Hermes Lite 2 (10 slices) via OpenHPSDR protocol 1 interface
+
+CWSL_DIGI v0.89 supports multiple receivers. For example, it is possible to use a QS1R and Red Pitaya together for 24 slices in one instance of CWSL_DIGI.
+
+CWSL_DIGI v0.88 and earlier require CWSL and will work with any receiver that works with SkimServ and CWSL.
+
 # Configuration 
 CWSL_DIGI versions 0.89 and later use a YAML (config.yaml) configuration file. CWSL_DIGI version 0.88 and earlier use an INI (config.ini) file.
 
