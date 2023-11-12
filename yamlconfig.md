@@ -37,3 +37,17 @@
 **log-file** specifies the location of a log file to generate. The log file contains the same messages that are displayed on the console. When `log-level` is set to 8, the resulting log file may become very large. By default, this option is not set and no log file is generated.
 
 `log-file: C:\CWSL_DIGI\log.txt`
+
+### Receivers
+
+`receivers` specifies the set of receivers. There is no limit on the number of receivers that may be used.
+
+Each receiver should have a `receiver-id`. This is a unique integer that identifies the receiver. The value is not important, but each receiver must have a unique `receiver-id`.
+
+`description` should describe the receiver. This is for display and logging purposes only.
+
+`interface` specifies the interface for the receiver. Valid options are:
+
+* `hermes` for openhpsdr protocol 1
+* `CWSL` for CWSL_Tee with SkimServ
+* The name of an Intf DLL that is used with SkimServ. For example `Qs1rIntf.dll` or `HermesIntf.dll`
