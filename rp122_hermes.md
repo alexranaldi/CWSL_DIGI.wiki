@@ -9,6 +9,8 @@ The MAC address of each receiver is specified under `options`. To discover the M
 
 
 ```
+receivers:
+
     - receiver-id: 2
       description: RP
       interface: hermes
