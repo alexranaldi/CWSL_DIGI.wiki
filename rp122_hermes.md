@@ -1,4 +1,4 @@
-This example shows a single Red Pitaya 122.18-16 used with [Pavel's software](http://pavel-demin.github.io/red-pitaya-notes/sdr-receiver-hpsdr-122-88/), which emulates two Hermes receivers with 8 slices each.
+This example shows a single Red Pitaya 122.88-16 used with [Pavel's software](http://pavel-demin.github.io/red-pitaya-notes/sdr-receiver-hpsdr-122-88/), which emulates two Hermes receivers with 8 slices each.
 
 Here, both receivers are configured with 5 slices, but this may be increased to 8, for a total of 16. 
 
