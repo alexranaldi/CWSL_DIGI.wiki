@@ -75,7 +75,6 @@ receivers:
       options:
         bandwidth: 192kHz
         mac: 00:26:32:f0:ff:3d
-        shared-mem-id: 4
 
       decoders:
    
