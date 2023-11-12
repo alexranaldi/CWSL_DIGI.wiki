@@ -40,7 +40,7 @@
 
 `log-file: C:\CWSL_DIGI\log.txt`
 
-### Receivers
+## Receivers
 
 `receivers` specifies the set of receivers. There is no limit on the number of receivers that may be used.
 
@@ -53,3 +53,17 @@ Each receiver should have a `receiver-id`. This is a unique integer that identif
 * `hermes` for openhpsdr protocol 1
 * `CWSL` for CWSL_Tee with SkimServ
 * The name of an Intf DLL that is used with SkimServ. For example `Qs1rIntf.dll` or `HermesIntf.dll`
+
+Receivers (except for those using `interface: cwsl`) must specify a list of `slices`, each which specifies the center frequency of the slice at the receiver's sample rate. cwsl receivers do not need `slices` because that information comes from SkimServ.
+
+```
+      slices:
+         #10m
+                  - {frequency: 28092000}
+         #15m
+                  - {frequency: 21092000}
+```
+## Decoders
+
+Decoders may be specified within a receiver, or globally. 
+
