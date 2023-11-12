@@ -67,3 +67,35 @@ Receivers (except for those using `interface: cwsl`) must specify a list of `sli
 
 Decoders may be specified within a receiver, or globally. 
 
+## Reporting
+
+### PSK Reporter
+
+```
+pskreporter:
+    enable: yes
+```
+
+### Reverse Beacon Network
+```
+rbn:
+    enable: yes
+    ip: 127.0.0.1
+    port: 2215
+```
+
+### WSPRnet
+
+```
+wsprnet:
+    enable: yes
+```
+
+### SOTAmat
+```
+sotamat:
+    enable: yes
+    username: W2AXR
+    password: abc123
+```
+
