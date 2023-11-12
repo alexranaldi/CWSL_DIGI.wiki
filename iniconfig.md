@@ -1,0 +1,1 @@
+config.ini is for CWSL_DIGI versions 0.88 and earlier. Use the provided config.ini as a reference.
