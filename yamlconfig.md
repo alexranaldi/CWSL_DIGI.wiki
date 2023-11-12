@@ -4,9 +4,11 @@
 
 * [[QS1R with CWSL and SkimServ|config_qs1r_cwsl]]
 * [[QS1R with Qs1rIntf.dll|config_qs1r_intf]]
-* [[Red Pitaya 122.18-16 direct (2x8=16 slices)|rp122_hermes]]
-* [[Red Pitaya 122.18-16 with CWSL and SkimServ (2x8=16 slices)|rp122_cwsl]]
+* [[Red Pitaya 122.88-16 direct (2x8=16 slices)|rp122_hermes]]
+* [[Red Pitaya 122.88-16 with CWSL and SkimServ (2x8=16 slices)|rp122_cwsl]]
 * [[Hermes Lite 2 (10 slices)|hl2_10_slices]]
+* [[Red Pitaya 122.88-16 and QS1R with CWSL and SkimServ (8+8+7=23 slices)|rp122_qs1r_cwsl]]
+* [[Red Pitaya 122.88-16 and QS1R (8+8+7=23 slices)|rp122_qs1r]]
 
 # Configuration Items
 
