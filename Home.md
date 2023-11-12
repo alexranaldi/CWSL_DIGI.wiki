@@ -2,9 +2,9 @@ Welcome to the CWSL_DIGI wiki!
 
 # Receivers
 CWSL_DIGI v0.89 can use the following mechanisms to receive data from SDRs:
-* CWSL_Tee
+* [CWSL](https://github.com/HrochL/CWSL)
 * OpenHPSDR Protocol 1
-* SkimServ Interface DLLs (e.g., Qs1rIntf.dll, HermesIntf.dll)
+* [SkimServ](http://www.dxatlas.com/SkimServer/) Interface DLLs (e.g., Qs1rIntf.dll, HermesIntf.dll)
 
 CWSL_DIGI is known to work with:
 * Any receiver that works with SkimServ and CWSL (up to 8 slices)
