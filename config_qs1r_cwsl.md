@@ -15,7 +15,7 @@ receivers:
       interface: CWSL
 
       options:
-        bandwidth: 192kHz
+        samplerate: 192000
         shared-mem-id: 3
 
       decoders:
