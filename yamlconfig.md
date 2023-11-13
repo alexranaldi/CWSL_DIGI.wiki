@@ -63,6 +63,15 @@ Receivers (except for those using `interface: cwsl`) must specify a list of `sli
          #15m
                   - {frequency: 21092000}
 ```
+
+Each receiver may have `options`, depending on the `interface` used for the receiver. For receivers with `interface: hermes`, the following options should be specified: `samplerate`, `mac`. For receivers with interface `cwsl`, the following options should be specified: `shared-mem-id`, `samplerate`. For receivers using an interface DLL, the following options should be specified: `samplerate`. 
+
+`samplerate` is the receiver's sample rate in Hz.
+
+`mac` is the receiver's MAC address, colon separated.
+
+`shared-mem-id` is the CWSL shared memory id. 
+
 ## Decoders
 
 Decoders may be specified within a receiver, or globally. 
