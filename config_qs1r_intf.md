@@ -19,7 +19,7 @@ receivers:
         - {frequency: 7074000}
 
       options:
-        bandwidth: 192kHz
+        samplerate: 192000
 
       decoders:
         # 20m
