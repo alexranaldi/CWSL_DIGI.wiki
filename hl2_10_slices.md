@@ -28,7 +28,7 @@ receivers:
                   - {frequency: 1892000}
 
       options:
-        bandwidth: 192kHz
+        samplerate: 192000
         mac: 00:1c:c0:a2:03:09
 
       decoders:
