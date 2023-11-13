@@ -22,7 +22,7 @@ receivers:
          - {frequency: 10136000}
         
       options:
-        bandwidth: 192kHz
+        samplerate: 192000
         mac: 00:26:32:f0:81:3d
 
       decoders:
@@ -73,7 +73,7 @@ receivers:
          - {frequency: 28092000}
          
       options:
-        bandwidth: 192kHz
+        samplerate: 192000
         mac: 00:26:32:f0:ff:3d
 
       decoders:
