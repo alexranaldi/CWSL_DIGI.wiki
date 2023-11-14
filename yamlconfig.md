@@ -14,11 +14,11 @@
 
 ## Station Settings
 
-**station-callsign** specifies the amateur radio callsign of the receiver. This callsign is used when reporting to spotting networks such as PSK Reporter and WSPRnet.
+**callsign** specifies the amateur radio callsign of the receiver. This callsign is used when reporting to spotting networks such as PSK Reporter and WSPRnet.
 
-`station-callsign: W2AXR`
+`callsign: W2AXR`
 
-**station-grid-locator** specifies the 6-character amateur radio grid square of the receiver. This grid locator is used when reporting to spotting networks such as PRK Reporter and WSPRnet.
+**grid-locator** specifies the 6-character amateur radio grid square of the receiver. This grid locator is used when reporting to spotting networks such as PRK Reporter and WSPRnet.
 
 `station-grid-locator: FN03ng`
 
