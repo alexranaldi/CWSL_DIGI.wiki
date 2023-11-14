@@ -74,7 +74,13 @@ Each receiver may have `options`, depending on the `interface` used for the rece
 
 ## Decoders
 
-Decoders may be specified within a receiver, or globally. 
+Decoders may be specified within a receiver's configuration, or globally. Decoders within a receiver are locked to that receiver only.
+
+Each decoder must include `frequency` and `mode` and may optionally include a separate spotter callsign for reporting purposes. 
+
+```
+- {frequency: 14074000, mode: FT8}
+```
 
 ## Reporting
 
