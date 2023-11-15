@@ -40,8 +40,15 @@
 
 `log-file: C:\CWSL_DIGI\log.txt`
 
-## Other Settings
+## Decoding
+
+`wsjtx-bin-folder` sets the local path to the folder containing jt9.exe.
+
+`js8-bin-folder` sets the local path to the folder containing js8.exe.
+
 `enable-auto-synchronize` is a boolean that specifies if the delta-time (DT) for each decoder should be corrected automatically. The maximum amount of correction that will be applied is one second, either forward or backwards (+1s to -1s). Correction targets a DT value of +0.1s. The default is `off`.
+
+`decoder-burden` specifies how much to decrease or increase the number of decoding processes from the automatically computed value. A value of 0.5 will result in half the number of decoders, while a value of 2 will double the number of decoders. The default is `1`.
 
 ## Receivers
 
