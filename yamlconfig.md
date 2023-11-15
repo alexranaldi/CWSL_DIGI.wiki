@@ -40,6 +40,9 @@
 
 `log-file: C:\CWSL_DIGI\log.txt`
 
+## Other Settings
+`enable-auto-synchronize` is a boolean that specifies if the delta-time (DT) for each decoder should be corrected automatically. The maximum amount of correction that will be applied is one second, either forward or backwards (+1s to -1s). Correction targets a DT value of +0.1s. The default is `off`.
+
 ## Receivers
 
 `receivers` specifies the set of receivers. There is no limit on the number of receivers that may be used.
